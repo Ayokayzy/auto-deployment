@@ -1,0 +1,38 @@
+# Ignore deployment logs
+deploy_*.log
+
+# Ignore SSH keys and secrets
+*.pem
+*.key
+*.crt
+*.pub
+*.env
+*.zed
+*.secret
+*.bak
+
+# Ignore node_modules and Python virtualenvs (if present)
+node_modules/
+venv/
+__pycache__/
+
+# Ignore Docker artifacts
+*.tar
+*.img
+
+# Ignore temporary files
+*.swp
+*.swo
+*.tmp
+*.DS_Store
+
+# Ignore local repo clones
+string-analyzer/
+*/string-analyzer/
+
+# Ignore backup files
+*~
+*.old
+
+# Ignore .ignore itself (optional, if you want to keep it out of deployments)
+.ignore
